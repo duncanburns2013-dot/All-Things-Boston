@@ -19,7 +19,7 @@ City government accountability dashboard — **10 tabs, 50+ interactive charts**
 | Commercial RE | 14 | 7-section deep-dive: vacancy → CMBS → tax impact | C&W Q2 2026, Trepp Jun 2026, Colliers, Boston Assessing, MLS PIN |
 | Housing | 6 | Residential sale prices, rent, inventory 2018–2026 | MLS PIN |
 | 311 Services | 7 | Service equity gap by neighborhood | data.boston.gov 311 open dataset |
-| Pension/OPEB | 6 | Funded ratio, unfunded liability, peer comparison | Boston Retirement System, ACFRs |
+| Pension/OPEB | 5 | Funded ratio, unfunded liability, contributions, retiree health | Boston ACFR FY2025, Boston Retirement System 1/1/26 valuation, PERAC |
 
 ---
 
@@ -53,7 +53,7 @@ Boston residential average single-family price up 55% since 2018 ($813K → $1.2
 The same 4 neighborhoods absorbing 80% of Boston's shootings also wait **3–4× longer** for basic 311 services. Mattapan average resolution time: 11.2 days. Back Bay: 3.1 days. Rodent complaints up 62% since 2019. 31% of graffiti requests and 28% of streetlight requests sit unresolved past 30 days. The city spends $28.5M on equity offices while service delivery to minority neighborhoods is measurably slower — sourced from data.boston.gov 311 open dataset.
 
 ### Pension/OPEB *(new)*
-Boston Retirement System is **85.8% funded** (FY2025) — better than Chicago (48.5%), Philadelphia (47.3%), and NYC (71.2%). But the unfunded pension liability is still **$1.3B**, and OPEB (retiree health benefits) carries a **$2.1B actuarial liability with zero trust assets** — pure pay-as-you-go. Combined shortfall: **$3.4 billion** — 119× the DEI budget, 1,030× the Veterans budget. Annual pension payment alone ($484M) exceeds 10% of the total city budget.
+Boston's audited unfunded pension and retiree-health liabilities total **$3.9 billion** as of June 30, 2025 ($1.17B pension + $2.76B OPEB) — 138× the DEI budget, 1,190× the Veterans budget. The retirement system for non-teacher employees is **93.7% funded** (January 1, 2026); with state-paid teachers included it was 74.2% on the audit basis. The OPEB trust holds **$1.27B** against a $4.03B liability (31.6% funded). The City's FY2025 pension contribution ($407M) equaled 8.6% of General Fund spending. *Corrected 2026-12-12.*
 
 ---
 
@@ -80,8 +80,8 @@ Boston Retirement System is **85.8% funded** (FY2025) — better than Chicago (4
 - **Budget figures** are General Fund *actual expenditures* on a budgetary basis, not appropriations. Source: Schedule of Expenditures Compared to Budget in each ACFR.
 - **DEI tier definitions**: Tier 1 = departments whose primary stated mission is equity/identity with no independent service-delivery function. Tier 2 = departments with operational missions but explicit equity framing. All department names copied verbatim from ACFR expenditure schedules.
 - **311 resolution times** are calendar days from ticket open to ticket closed, as recorded in the open dataset. Neighborhood assignment uses BPD neighborhood boundaries.
-- **Pension funded ratio** uses the actuarial (smoothed) asset value per Boston Retirement System annual valuations. Assumed return: 7.0%.
-- **OPEB liability** per GASB 75 actuarial basis. No OPEB trust fund has been established as of FY2025.
+- **Pension funded ratio**: 93.7% is non-teachers on the funding (actuarial value) basis, January 1, 2026 valuation; assumed return 6.90%. The FY2019–FY2025 history is the audit basis for the whole system, teachers included (market value, prior December 31).
+- **OPEB liability** per GASB 75, City plan, measured June 30, 2025. PERAC's 2026 OPEB summary (26.8%) is the June 30, 2023 measurement and includes the Public Health Commission.
 - **CRE vacancy** figures vary by brokerage due to differing definitions of "availability" vs. "vacancy" and submarket boundaries.
 
 ---
