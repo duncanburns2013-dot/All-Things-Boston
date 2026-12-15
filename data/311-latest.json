@@ -1,5 +1,5 @@
 {
-  "fetched_at": "2026-12-07T22:15:49.535270+00:00",
+  "fetched_at": "2026-12-15T05:50:43.881227+00:00",
   "source": "data.boston.gov CKAN \u2014 311 Service Requests",
   "dataset_url": "https://data.boston.gov/dataset/311-service-requests",
   "note": "Boston split 311 across a legacy per-year resource and a differently-structured NEW SYSTEM resource when the backend changed in Oct 2025. Years from 2025 union both.",
@@ -236,7 +236,7 @@
         },
         "Beacon Hill": {
           "n": 8868,
-          "avg_days": 5.8,
+          "avg_days": 5.84,
           "source_labels": [
             "Beacon Hill"
           ],
@@ -268,7 +268,7 @@
         },
         "Dorchester": {
           "n": 35565,
-          "avg_days": 8.63,
+          "avg_days": 8.64,
           "source_labels": [
             "Dorchester"
           ],
@@ -276,7 +276,7 @@
         },
         "Downtown / Financial District": {
           "n": 16303,
-          "avg_days": 8.02,
+          "avg_days": 8.05,
           "source_labels": [
             "Downtown",
             "Downtown / Financial District"
@@ -473,10 +473,10 @@
         "Roadway Repair": 546,
         "Ground Maintenance": 471,
         "Equipment Repair": 461,
-        "Street Light Outage": 152,
+        "Street Light Outage": 150,
         "Domestic Animal Issue": 90,
         "Wild Animal Issue": 44,
-        "Street Light Other": 24,
+        "Street Light Other": 23,
         "Lost Pet": 10,
         "Street Light Knockdown": 8,
         "Fallen Tree or Branches": 3,
@@ -488,8 +488,8 @@
     "2026": {
       "by_neighborhood": {
         "Allston / Brighton": {
-          "n": 28032,
-          "avg_days": 4.53,
+          "n": 28422,
+          "avg_days": 4.74,
           "source_labels": [
             "Allston",
             "Allston / Brighton",
@@ -498,32 +498,32 @@
           "is_catchall": false
         },
         "Back Bay": {
-          "n": 14748,
-          "avg_days": 4.18,
+          "n": 14906,
+          "avg_days": 4.39,
           "source_labels": [
             "Back Bay"
           ],
           "is_catchall": false
         },
         "Beacon Hill": {
-          "n": 8799,
-          "avg_days": 3.51,
+          "n": 8894,
+          "avg_days": 3.79,
           "source_labels": [
             "Beacon Hill"
           ],
           "is_catchall": false
         },
         "Boston": {
-          "n": 9506,
-          "avg_days": 4.24,
+          "n": 9713,
+          "avg_days": 4.19,
           "source_labels": [
             "Boston"
           ],
           "is_catchall": true
         },
         "Charlestown": {
-          "n": 9319,
-          "avg_days": 7.05,
+          "n": 9447,
+          "avg_days": 7.21,
           "source_labels": [
             "Charlestown"
           ],
@@ -538,16 +538,16 @@
           "is_catchall": false
         },
         "Dorchester": {
-          "n": 40714,
-          "avg_days": 4.4,
+          "n": 41362,
+          "avg_days": 4.63,
           "source_labels": [
             "Dorchester"
           ],
           "is_catchall": false
         },
         "Downtown / Financial District": {
-          "n": 14122,
-          "avg_days": 5.21,
+          "n": 14270,
+          "avg_days": 5.34,
           "source_labels": [
             "Downtown",
             "Downtown / Financial District"
@@ -555,16 +555,16 @@
           "is_catchall": false
         },
         "East Boston": {
-          "n": 18669,
-          "avg_days": 4.49,
+          "n": 18932,
+          "avg_days": 4.81,
           "source_labels": [
             "East Boston"
           ],
           "is_catchall": false
         },
         "Fenway / Kenmore / Audubon Circle / Longwood": {
-          "n": 7484,
-          "avg_days": 4.94,
+          "n": 7692,
+          "avg_days": 5.21,
           "source_labels": [
             "Fenway",
             "Fenway / Kenmore / Audubon Circle / Longwood",
@@ -573,8 +573,8 @@
           "is_catchall": false
         },
         "Greater Mattapan": {
-          "n": 9596,
-          "avg_days": 4.71,
+          "n": 9685,
+          "avg_days": 5.13,
           "source_labels": [
             "Greater Mattapan",
             "Mattapan"
@@ -582,48 +582,48 @@
           "is_catchall": false
         },
         "Hyde Park": {
-          "n": 8548,
-          "avg_days": 5.73,
+          "n": 8653,
+          "avg_days": 6.37,
           "source_labels": [
             "Hyde Park"
           ],
           "is_catchall": false
         },
         "Jamaica Plain": {
-          "n": 17631,
-          "avg_days": 4.71,
+          "n": 17861,
+          "avg_days": 5.04,
           "source_labels": [
             "Jamaica Plain"
           ],
           "is_catchall": false
         },
         "Mission Hill": {
-          "n": 4816,
-          "avg_days": 4.03,
+          "n": 4879,
+          "avg_days": 4.26,
           "source_labels": [
             "Mission Hill"
           ],
           "is_catchall": false
         },
         "Roslindale": {
-          "n": 10466,
-          "avg_days": 5.83,
+          "n": 10600,
+          "avg_days": 6.07,
           "source_labels": [
             "Roslindale"
           ],
           "is_catchall": false
         },
         "Roxbury": {
-          "n": 24680,
-          "avg_days": 3.95,
+          "n": 25003,
+          "avg_days": 4.18,
           "source_labels": [
             "Roxbury"
           ],
           "is_catchall": false
         },
         "South Boston / South Boston Waterfront": {
-          "n": 26206,
-          "avg_days": 3.69,
+          "n": 26604,
+          "avg_days": 3.88,
           "source_labels": [
             "South Boston",
             "South Boston / South Boston Waterfront",
@@ -632,56 +632,56 @@
           "is_catchall": false
         },
         "South End": {
-          "n": 22566,
-          "avg_days": 4.57,
+          "n": 22916,
+          "avg_days": 4.81,
           "source_labels": [
             "South End"
           ],
           "is_catchall": false
         },
         "West Roxbury": {
-          "n": 8744,
-          "avg_days": 6.45,
+          "n": 8880,
+          "avg_days": 6.81,
           "source_labels": [
             "West Roxbury"
           ],
           "is_catchall": false
         },
         "Bay Village": {
-          "n": 519,
-          "avg_days": 5.25,
+          "n": 536,
+          "avg_days": 6.65,
           "source_labels": [
             "Bay Village"
           ],
           "is_catchall": false
         },
         "Chinatown": {
-          "n": 1003,
-          "avg_days": 4.31,
+          "n": 1047,
+          "avg_days": 5.25,
           "source_labels": [
             "Chinatown"
           ],
           "is_catchall": false
         },
         "Leather District": {
-          "n": 115,
-          "avg_days": 9.13,
+          "n": 121,
+          "avg_days": 9.63,
           "source_labels": [
             "Leather District"
           ],
           "is_catchall": false
         },
         "North End": {
-          "n": 4063,
-          "avg_days": 4.45,
+          "n": 4212,
+          "avg_days": 5.38,
           "source_labels": [
             "North End"
           ],
           "is_catchall": false
         },
         "West End": {
-          "n": 724,
-          "avg_days": 4.44,
+          "n": 746,
+          "avg_days": 4.64,
           "source_labels": [
             "West End"
           ],
@@ -690,86 +690,86 @@
       },
       "top_categories": {
         "Parking Enforcement": 52623,
-        "Litter & Debris": 13304,
+        "Litter & Debris": 13732,
         "Request for Snow Plowing": 12724,
+        "Illegal Parking": 12138,
         "Unshoveled Sidewalk": 11731,
         "Requests for Street Cleaning": 11009,
         "Improper Storage of Trash (Barrels)": 10950,
-        "Illegal Parking": 10755,
-        "Needle Pickup": 9149,
+        "Needle Pickup": 9312,
         "Request for Pothole Repair": 8428,
         "CE Collection": 6672,
+        "Missed Waste Pick-up": 5758,
         "Rodent Activity": 5636,
-        "Missed Waste Pick-up": 5616,
         "Sign Repair": 5391,
         "Missed Trash/Recycling/Yard Waste/Bulk Item": 5076,
         "Abandoned Vehicles": 4760,
-        "Street Light Outage": 4389,
+        "Street Light Outage": 4520,
+        "Improper Trash Storage": 4357,
         "Poor Conditions of Property": 4347,
-        "Improper Trash Storage": 4239,
-        "Dead Animal General": 4062,
-        "Illegal Dumping or Disposal": 3897,
-        "Trash Placed Out Early": 3894,
-        "Domestic Animal Issue": 3892,
+        "Dead Animal General": 4168,
+        "Illegal Dumping or Disposal": 4008,
+        "Trash Placed Out Early": 3984,
+        "Domestic Animal Issue": 3969,
         "Traffic Signal Inspection": 3819,
         "Sidewalk Repair (Make Safe)": 3592,
-        "Sidewalk Repair": 3405,
+        "Sidewalk Repair": 3479,
         "Pick up Dead Animal": 3250,
-        "Pothole": 2788,
-        "Wild Animal Issue": 2766,
-        "Overflowing Trash": 2666,
-        "Pruning Request": 2655,
-        "Fallen Tree or Branches": 2611,
+        "Pothole": 2844,
+        "Wild Animal Issue": 2813,
+        "Overflowing Trash": 2731,
+        "Fallen Tree or Branches": 2683,
+        "Pruning Request": 2678,
         "Unsatisfactory Living Conditions": 2504,
+        "Illegally Blocked Sidewalk": 2398,
         "Pest Infestation - Residential": 2344,
-        "Illegally Blocked Sidewalk": 2306,
-        "Park Groundskeeping": 2120,
-        "Other": 2049,
+        "Park Groundskeeping": 2153,
+        "Other": 2105,
         "Request for Recycling Cart": 1995,
         "Illegal Dumping": 1785,
+        "Illegal Graffiti": 1693,
         "Recycling Cart Return": 1654,
-        "Illegal Graffiti": 1652,
         "Empty Litter Basket": 1646,
         "Space Savers": 1510,
-        "Utility Contractor Complaints": 1466,
+        "Utility Contractor Complaints": 1499,
         "Graffiti Removal": 1399,
-        "Broken Park Equipment": 1354,
-        "Tree or Stump Removal": 1318,
-        "Overgrown Weeds": 1271,
+        "Broken Park Equipment": 1372,
+        "Tree or Stump Removal": 1334,
+        "Overgrown Weeds": 1276,
         "Sticker Request": 1178,
-        "Street Light Other": 1027
+        "Street Light Other": 1067
       },
       "unresolved_over_30d_by_type": {
         "Parking Enforcement": 43906,
         "Request for Snow Plowing": 3264,
         "Sidewalk Repair (Make Safe)": 2391,
         "Request for Pothole Repair": 2105,
-        "Sidewalk Repair": 2008,
+        "Sidewalk Repair": 2071,
         "Sign Repair": 1722,
         "Improper Storage of Trash (Barrels)": 1033,
-        "Street Light Outage": 823,
+        "Street Light Outage": 885,
         "Abandoned Bicycle": 722,
         "Unshoveled Sidewalk": 688,
-        "Pruning Request": 614,
         "Space Savers": 605,
+        "Pruning Request": 560,
         "Requests for Street Cleaning": 559,
-        "Pothole": 500,
-        "Litter & Debris": 489,
+        "Pothole": 498,
         "Transportation General Request": 433,
         "Misc. Snow Complaint": 405,
         "Traffic Signal Inspection": 396,
-        "Illegal Graffiti": 395,
+        "Domestic Animal Issue": 391,
         "Encampments": 389,
-        "Utility Contractor Complaints": 381,
-        "Domestic Animal Issue": 373,
+        "Utility Contractor Complaints": 376,
+        "Illegal Graffiti": 362,
         "Loud Parties/Music/People": 301,
-        "New / Modified Sign Request": 249,
-        "Illegally Blocked Sidewalk": 241,
-        "Tree or Stump Removal": 231,
-        "Wild Animal Issue": 227,
-        "Street Light Other": 191,
-        "Missed Waste Pick-up": 187,
-        "Illegal Parking": 187
+        "New / Modified Sign Request": 282,
+        "Illegal Parking": 272,
+        "Litter & Debris": 247,
+        "Wild Animal Issue": 235,
+        "Tree or Stump Removal": 219,
+        "Illegally Blocked Sidewalk": 219,
+        "Street Light Other": 195,
+        "Traffic Signal Request": 155
       }
     }
   },
@@ -779,7 +779,7 @@
       "id": "254adca6-64ab-4c5c-9fc0-a6da622be185",
       "kind": "new",
       "year": null,
-      "last_modified": "2026-12-07T20:04:02.681925",
+      "last_modified": "2026-12-14T17:30:22.599549",
       "columns": {
         "opened": "open_date",
         "closed": "close_date",
@@ -793,7 +793,7 @@
       "id": "1a0b420d-99f1-4887-9851-990b2a5a6e17",
       "kind": "legacy",
       "year": 2026,
-      "last_modified": "2026-12-07T20:03:51.429898",
+      "last_modified": "2026-12-14T17:28:20.028292",
       "columns": {
         "opened": "open_dt",
         "closed": "closed_dt",
@@ -1021,7 +1021,7 @@
     "2023": 307791,
     "2024": 306756,
     "2025": 280222,
-    "2026": 292184
+    "2026": 296496
   },
   "annual_provenance": {
     "2019": {
@@ -1048,13 +1048,13 @@
     },
     "2026": {
       "311 Service Requests - 2026": 191730,
-      "311 Service Requests - NEW SYSTEM": 100454
+      "311 Service Requests - NEW SYSTEM": 104766
     }
   },
   "by_neighborhood": {
     "Allston / Brighton": {
-      "n": 28032,
-      "avg_days": 4.53,
+      "n": 28422,
+      "avg_days": 4.74,
       "source_labels": [
         "Allston",
         "Allston / Brighton",
@@ -1063,32 +1063,32 @@
       "is_catchall": false
     },
     "Back Bay": {
-      "n": 14748,
-      "avg_days": 4.18,
+      "n": 14906,
+      "avg_days": 4.39,
       "source_labels": [
         "Back Bay"
       ],
       "is_catchall": false
     },
     "Beacon Hill": {
-      "n": 8799,
-      "avg_days": 3.51,
+      "n": 8894,
+      "avg_days": 3.79,
       "source_labels": [
         "Beacon Hill"
       ],
       "is_catchall": false
     },
     "Boston": {
-      "n": 9506,
-      "avg_days": 4.24,
+      "n": 9713,
+      "avg_days": 4.19,
       "source_labels": [
         "Boston"
       ],
       "is_catchall": true
     },
     "Charlestown": {
-      "n": 9319,
-      "avg_days": 7.05,
+      "n": 9447,
+      "avg_days": 7.21,
       "source_labels": [
         "Charlestown"
       ],
@@ -1103,16 +1103,16 @@
       "is_catchall": false
     },
     "Dorchester": {
-      "n": 40714,
-      "avg_days": 4.4,
+      "n": 41362,
+      "avg_days": 4.63,
       "source_labels": [
         "Dorchester"
       ],
       "is_catchall": false
     },
     "Downtown / Financial District": {
-      "n": 14122,
-      "avg_days": 5.21,
+      "n": 14270,
+      "avg_days": 5.34,
       "source_labels": [
         "Downtown",
         "Downtown / Financial District"
@@ -1120,16 +1120,16 @@
       "is_catchall": false
     },
     "East Boston": {
-      "n": 18669,
-      "avg_days": 4.49,
+      "n": 18932,
+      "avg_days": 4.81,
       "source_labels": [
         "East Boston"
       ],
       "is_catchall": false
     },
     "Fenway / Kenmore / Audubon Circle / Longwood": {
-      "n": 7484,
-      "avg_days": 4.94,
+      "n": 7692,
+      "avg_days": 5.21,
       "source_labels": [
         "Fenway",
         "Fenway / Kenmore / Audubon Circle / Longwood",
@@ -1138,8 +1138,8 @@
       "is_catchall": false
     },
     "Greater Mattapan": {
-      "n": 9596,
-      "avg_days": 4.71,
+      "n": 9685,
+      "avg_days": 5.13,
       "source_labels": [
         "Greater Mattapan",
         "Mattapan"
@@ -1147,48 +1147,48 @@
       "is_catchall": false
     },
     "Hyde Park": {
-      "n": 8548,
-      "avg_days": 5.73,
+      "n": 8653,
+      "avg_days": 6.37,
       "source_labels": [
         "Hyde Park"
       ],
       "is_catchall": false
     },
     "Jamaica Plain": {
-      "n": 17631,
-      "avg_days": 4.71,
+      "n": 17861,
+      "avg_days": 5.04,
       "source_labels": [
         "Jamaica Plain"
       ],
       "is_catchall": false
     },
     "Mission Hill": {
-      "n": 4816,
-      "avg_days": 4.03,
+      "n": 4879,
+      "avg_days": 4.26,
       "source_labels": [
         "Mission Hill"
       ],
       "is_catchall": false
     },
     "Roslindale": {
-      "n": 10466,
-      "avg_days": 5.83,
+      "n": 10600,
+      "avg_days": 6.07,
       "source_labels": [
         "Roslindale"
       ],
       "is_catchall": false
     },
     "Roxbury": {
-      "n": 24680,
-      "avg_days": 3.95,
+      "n": 25003,
+      "avg_days": 4.18,
       "source_labels": [
         "Roxbury"
       ],
       "is_catchall": false
     },
     "South Boston / South Boston Waterfront": {
-      "n": 26206,
-      "avg_days": 3.69,
+      "n": 26604,
+      "avg_days": 3.88,
       "source_labels": [
         "South Boston",
         "South Boston / South Boston Waterfront",
@@ -1197,56 +1197,56 @@
       "is_catchall": false
     },
     "South End": {
-      "n": 22566,
-      "avg_days": 4.57,
+      "n": 22916,
+      "avg_days": 4.81,
       "source_labels": [
         "South End"
       ],
       "is_catchall": false
     },
     "West Roxbury": {
-      "n": 8744,
-      "avg_days": 6.45,
+      "n": 8880,
+      "avg_days": 6.81,
       "source_labels": [
         "West Roxbury"
       ],
       "is_catchall": false
     },
     "Bay Village": {
-      "n": 519,
-      "avg_days": 5.25,
+      "n": 536,
+      "avg_days": 6.65,
       "source_labels": [
         "Bay Village"
       ],
       "is_catchall": false
     },
     "Chinatown": {
-      "n": 1003,
-      "avg_days": 4.31,
+      "n": 1047,
+      "avg_days": 5.25,
       "source_labels": [
         "Chinatown"
       ],
       "is_catchall": false
     },
     "Leather District": {
-      "n": 115,
-      "avg_days": 9.13,
+      "n": 121,
+      "avg_days": 9.63,
       "source_labels": [
         "Leather District"
       ],
       "is_catchall": false
     },
     "North End": {
-      "n": 4063,
-      "avg_days": 4.45,
+      "n": 4212,
+      "avg_days": 5.38,
       "source_labels": [
         "North End"
       ],
       "is_catchall": false
     },
     "West End": {
-      "n": 724,
-      "avg_days": 4.44,
+      "n": 746,
+      "avg_days": 4.64,
       "source_labels": [
         "West End"
       ],
@@ -1255,30 +1255,30 @@
   },
   "top_categories": {
     "Parking Enforcement": 52623,
-    "Litter & Debris": 13304,
+    "Litter & Debris": 13732,
     "Request for Snow Plowing": 12724,
+    "Illegal Parking": 12138,
     "Unshoveled Sidewalk": 11731,
     "Requests for Street Cleaning": 11009,
     "Improper Storage of Trash (Barrels)": 10950,
-    "Illegal Parking": 10755,
-    "Needle Pickup": 9149,
+    "Needle Pickup": 9312,
     "Request for Pothole Repair": 8428,
     "CE Collection": 6672,
+    "Missed Waste Pick-up": 5758,
     "Rodent Activity": 5636,
-    "Missed Waste Pick-up": 5616,
     "Sign Repair": 5391,
     "Missed Trash/Recycling/Yard Waste/Bulk Item": 5076,
     "Abandoned Vehicles": 4760,
-    "Street Light Outage": 4389,
+    "Street Light Outage": 4520,
+    "Improper Trash Storage": 4357,
     "Poor Conditions of Property": 4347,
-    "Improper Trash Storage": 4239,
-    "Dead Animal General": 4062,
-    "Illegal Dumping or Disposal": 3897,
-    "Trash Placed Out Early": 3894,
-    "Domestic Animal Issue": 3892,
+    "Dead Animal General": 4168,
+    "Illegal Dumping or Disposal": 4008,
+    "Trash Placed Out Early": 3984,
+    "Domestic Animal Issue": 3969,
     "Traffic Signal Inspection": 3819,
     "Sidewalk Repair (Make Safe)": 3592,
-    "Sidewalk Repair": 3405
+    "Sidewalk Repair": 3479
   },
   "rodent_by_year": {
     "2019": 2355,
@@ -1295,32 +1295,32 @@
     "Request for Snow Plowing": 3264,
     "Sidewalk Repair (Make Safe)": 2391,
     "Request for Pothole Repair": 2105,
-    "Sidewalk Repair": 2008,
+    "Sidewalk Repair": 2071,
     "Sign Repair": 1722,
     "Improper Storage of Trash (Barrels)": 1033,
-    "Street Light Outage": 823,
+    "Street Light Outage": 885,
     "Abandoned Bicycle": 722,
     "Unshoveled Sidewalk": 688,
-    "Pruning Request": 614,
     "Space Savers": 605,
+    "Pruning Request": 560,
     "Requests for Street Cleaning": 559,
-    "Pothole": 500,
-    "Litter & Debris": 489,
+    "Pothole": 498,
     "Transportation General Request": 433,
     "Misc. Snow Complaint": 405,
     "Traffic Signal Inspection": 396,
-    "Illegal Graffiti": 395,
+    "Domestic Animal Issue": 391,
     "Encampments": 389,
-    "Utility Contractor Complaints": 381,
-    "Domestic Animal Issue": 373,
+    "Utility Contractor Complaints": 376,
+    "Illegal Graffiti": 362,
     "Loud Parties/Music/People": 301,
-    "New / Modified Sign Request": 249,
-    "Illegally Blocked Sidewalk": 241,
-    "Tree or Stump Removal": 231,
-    "Wild Animal Issue": 227,
-    "Street Light Other": 191,
-    "Missed Waste Pick-up": 187,
-    "Illegal Parking": 187
+    "New / Modified Sign Request": 282,
+    "Illegal Parking": 272,
+    "Litter & Debris": 247,
+    "Wild Animal Issue": 235,
+    "Tree or Stump Removal": 219,
+    "Illegally Blocked Sidewalk": 219,
+    "Street Light Other": 195,
+    "Traffic Signal Request": 155
   },
   "warnings": []
 }
